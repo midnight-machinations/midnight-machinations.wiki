@@ -17,7 +17,7 @@ Before doing anything, discuss this with Sam. If he has already given approval, 
 * Add the role to the RoleState type in `game/rolestate.d`
 * Add the role to `resources/roles.json`
   - Remember to supply associated chat messages - this is for the wiki
-* Handle any new chat messages in `game/ChatMessage.tsx` and `resources/styling/chatMessage.json`
+* Handle any new chat messages in `game/ChatMessage.tsx` and `resources/styling/chatMessage.json` and add it roles in `resources/roles.json`
 * Add any new packets to `game/packet.tsx` and `game/messageListener.tsx`
 * Add language in `resources/lang/en_us.json` 
   - Wiki page
