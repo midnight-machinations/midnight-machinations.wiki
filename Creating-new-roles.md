@@ -1,4 +1,3 @@
-# Creating new roles
 Before doing anything, discuss this with Sam. If he has already given approval, then do the following:
 
 ## Backend
