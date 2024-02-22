@@ -23,6 +23,7 @@ Before doing anything, discuss this with Sam. If he has already given approval, 
 * Add any new packets to `game/packet.tsx` and `game/messageListener.tsx`
 * Add language in `resources/lang/en_us.json` 
   - Wiki page
+  - Priority wiki page
   - Chat messages
   - Tags
   - The role itself
