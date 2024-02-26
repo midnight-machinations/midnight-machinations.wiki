@@ -1,14 +1,27 @@
-# SSH into the server
-- cd /mafia-app/updater
+## Before making the release:
+- Make sure languages are up-to-date
 
-# Start Server
-- ./auth.sh
+SSH into the server
+```bash
+cd /mafia-app/updater
+```
 
-# systemctl status nginx
-- lsof -i :3000
-- kill PID
+## Redownload & Start Server
+```bash
+./auth.sh
+```
 
-- systemctl restart mafia-game-client
-- systemctl restart mafia-game-server
+## Kill previous client
+```bash
+# Check status
+systemctl status nginx
+# Find the process using the port (the previous version of the server)
+lsof -i :3000
+kill PID
+```
 
-
+## Restart Processes
+```bash
+systemctl restart mafia-game-client
+systemctl restart mafia-game-server
+```
