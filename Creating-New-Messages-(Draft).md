@@ -18,7 +18,7 @@
 * The fields of the message should be written in lowerCamelCase
 
 #### In `client/src/resources/lang/en_us.json`:
-* Add a key in the format "chatMessage.<yourChatMessage>": "<Your message text.>".
+* Add a key in the format "chatMessage.\<yourChatMessage\>": "\<Your message text.\>".
 
 #### In `client/src/components/ChatMessage.tsx`:
 * Add the type and its corresponding fields to export type ChatMessageVariant.
