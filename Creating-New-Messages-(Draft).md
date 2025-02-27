@@ -8,9 +8,9 @@
 * IDK how and when #[serde(rename_all = "camelCase")] should be added.
 
 #### Misc:
-* If the message is a message players should receive at the end of night, it should be sent to the player via `player_ref.push_night_message(game, ChatMessageVariant::<YourMessage>{<fields>})`.
-* If the message is being sent to a <a href="https://mafia.jackpapel.com/wiki/standard/chatGroup">chat group</a>, it should be sent via `game.add_message_to_chat_group(<group>, ChatMessageVariant::<YourMessage>{<fields>})`. (Note All is a chat group).
-* If the message is sent to induvial players and is not an end of night message, it should be sent to the player via `player_ref.add_private_chat_message(game, ChatMessageVariant::<YourMessage>{<fields>})`.
+* If the message is a message players should receive at the end of night, it should be sent to the player via `player_ref.push_night_message(game, ChatMessageVariant::\<YourMessage\>{\<fields\>})`.
+* If the message is being sent to a <a href="https://mafia.jackpapel.com/wiki/standard/chatGroup">chat group</a>, it should be sent via `game.add_message_to_chat_group(\<group\>, ChatMessageVariant::\<YourMessage\>{\<fields\>})`. (Note All is a chat group).
+* If the message is sent to induvial players and is not an end of night message, it should be sent to the player via `player_ref.add_private_chat_message(game, ChatMessageVariant::\<YourMessage\>{\<fields\>})`.
 
 ## Frontend
 #### Formatting
@@ -18,7 +18,7 @@
 * The fields of the message should be written in lowerCamelCase
 
 #### In `client/src/resources/lang/en_us.json`:
-* Add a key in the format "chatMessage.<yourChatMessage>": "<Your message text.>".
+* Add a key in the format "chatMessage.\<yourChatMessage\>": "\<Your message text.\>".
 
 #### In `client/src/components/ChatMessage.tsx`:
 * Add the type and its corresponding fields to export type ChatMessageVariant.
