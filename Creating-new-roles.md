@@ -9,7 +9,6 @@ Before doing anything, discuss this with Sam. If he has already given approval, 
 * If the role has suspicious or innocent aura, add to those functions
 
 #### Elsewhere:
-* Set their `EndGameCondition` in `game/end_game_condition.rs`
 * Add to a role set in the `RoleSet::get_roles` function
 * Add associated `game::tag::Tag`s, `game::chat::ChatMessage`s, `packet::ToClientPacket`s, and `packet::ToServerPacket`s
 * game/settings.rs default exclusions
