@@ -3,9 +3,14 @@
 * The name of the message should be written in UpperCamelCase
 * The fields of the message should be written in snake_case
 
-#### In ``:
-* 
-*
+#### In `server/src/game/chat/chat_message_variant.rs`:
+* Add the message and its info as an enum variant.
+* IDK how and when #[serde(rename_all = "camelCase")] should be added.
+
+#### Misc:
+* If the message is a message players should receive at the end of night, it should be sent to the player via `player_ref.push_night_message(game, ChatMessageVariant::<YourMessage>{<fields>})`.
+* If the message is being sent to a <a href="https://mafia.jackpapel.com/wiki/standard/chatGroup">chat group</a>, it should be sent via `game.add_message_to_chat_group(<group>, ChatMessageVariant::<YourMessage>{<fields>})`. (Note All is a chat group).
+* If the message is sent to induvial players and is not an end of night message, it should be sent to the player via `player_ref.add_private_chat_message(game, ChatMessageVariant::<YourMessage>{<fields>})`.
 
 ## Frontend
 #### Formatting
@@ -21,11 +26,12 @@
 
 #### In `client/src/resources/roles.json`
 * If your message is related to specific role(s), add the message to the role's "chatMessages" field.
+* This will add the messages to its wiki page.
 
 #### In `client/src/resources/styling/chatMessage.json`
 <ul>
 <li>Add what style the message should be./li>
-<li>The various styles. The examples are listed are not the only messages that use the specified style.
+<li><strong>Styles</strong>
   <ul>
     <li>"result": The style used for messages containing things like TI, attacks and block information.</li>
     <li>"special": The style used typically used messages that update you on the current state of your abilities, e.g. the message at the beginning of each night that tells a engineer about the state of their trap.</li>
