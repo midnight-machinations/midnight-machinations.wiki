@@ -37,6 +37,6 @@
   * `center`: Can be combined with other styles, will center the message
   * `discreet`: The style used for whispers. Not recommended.
   * `warning`: The style of the message that tells you that you died. Not recommended.
-  * `target`: The style that
+  * `target`: The style that is used for telling players and insiders what the player selected for their ability. Not recommended.
   * `trial`: The style of the player voted xyz messages use and the style of messages sent when game ends, listing whether a player won or lost
   * `phase-change`: The style that phase change messages use. Don't use this.
