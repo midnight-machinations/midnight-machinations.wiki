@@ -26,8 +26,6 @@ Before doing anything, discuss this with Sam. If he has already given approval, 
   - Chat messages
   - Tags
   - The role itself
-* Add to `getRolesFromRoleSet` function in `game/roleListState.d.tsx`
-* Add to `resources/excludedRolePresets.json`
 * Create role-specific menu 
   - If only a small amount of information is required, create a small role-specific menu by editing the render function in `menu/game/gameScreenContent/RoleSpecificMenus/smallRoleSpecificMenu.tsx`.
   - If a larger menu is needed, create one in the `menu/game/gameScreenContent/RoleSpecificMenus/` folder and add it to `menu/game/gameScreenContent/RoleSpecific.tsx`
